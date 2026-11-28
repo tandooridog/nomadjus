@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ru" data-l="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nomadjus — Всеволод Акимов, юрист в IT</title>
+<meta name="description" content="Всеволод Акимов, юрист в IT и медиа. 20 лет практики: интеллектуальная собственность, лицензирование, договоры, персональные данные. Ташкент и удалённо.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://nomadjus.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="nomadjus — Всеволод Акимов, юрист для цифровых продуктов">
+<meta property="og:description" content="IP, лицензирование, договоры и персональные данные для IT и медиа. 20 лет практики.">
+<meta property="og:image" content="https://nomadjus.com/og.png">
+<meta property="og:url" content="https://nomadjus.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--fg:#14203a;--muted:#5a6478;--line:#dde1e8;--card:#fff;--navy:#1d3570;--sky:#3fa9d6;--ring-fill:#fff}
+@media (prefers-color-scheme: dark){:root{--bg:#0e1424;--fg:#e8ecf4;--muted:#98a2b8;--line:#232c42;--card:#141c30;--navy:#9db4ea;--sky:#5cc4ee;--ring-fill:#0e1424}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html[data-l=ru] [lang=en], html[data-l=en] [lang=ru]{display:none!important}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+a{color:var(--navy)}
+h1,h2,h3,.brand{font-family:Manrope,Inter,sans-serif}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;letter-spacing:-.02em;color:var(--navy);text-decoration:none}
+.brand svg{width:40px;height:40px}
+.brand em{font-style:normal;color:var(--sky)}
+.navr{display:flex;gap:8px;align-items:center}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:7px 14px;font:600 13px Inter,sans-serif;cursor:pointer}
+.btn{display:inline-block;background:var(--navy);color:var(--bg);text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px;white-space:nowrap}
+.btn.ghost{background:none;color:var(--navy);border:1px solid var(--navy)}
+
+header{padding:56px 0 64px}
+.kicker{color:var(--sky);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+h1{font-size:clamp(38px,6.5vw,64px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 20px;max-width:16ch}
+.lead{font-size:19px;color:var(--muted);margin:0 0 30px;max-width:56ch}
+.lead b{color:var(--fg);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:22px 0}
+.facts b{display:block;font-family:Manrope,sans-serif;font-size:32px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.facts span{color:var(--muted);font-size:14px}
+
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-size:32px;letter-spacing:-.02em;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card .ic{font-family:ui-monospace,Menlo,monospace;color:var(--sky);font-weight:600;font-size:14px}
+.card h3{margin:6px 0 8px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0}
+.tl time{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums;padding-top:2px}
+.tl h3{margin:0 0 4px;font-size:18px}
+.tl p{margin:0;color:var(--muted);font-size:15.5px}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 22px}
+.contact dt{color:var(--muted)}
+.contact dd{margin:0;font-weight:500}
+footer{padding:28px 0 44px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.soc{display:flex;gap:10px;align-items:center}.li{display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--navy);border-radius:8px;color:var(--navy)}.li:hover{background:var(--navy);color:var(--bg)}
+.photo{border-style:solid}
+.ph{background:color-mix(in srgb,var(--sky) 22%,transparent);border-radius:3px;padding:0 3px}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:16px;border:1px dashed var(--line);background:linear-gradient(160deg,var(--card),var(--bg));display:grid;place-items:center;color:var(--muted);font-size:14px;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.who{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.who li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:500}
+.price{display:flex;flex-direction:column}
+.price .sum{font-family:Manrope,sans-serif;font-weight:800;font-size:24px;color:var(--navy);margin:10px 0 0}
+.price.feat{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy)}
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:600;font-size:17.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--sky);font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:10px 0 0;color:var(--muted);max-width:70ch}
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;gap:32px}.photo{width:140px;order:-1}
+  .facts{grid-template-columns:1fr}.facts div{padding:14px 0;border-bottom:1px solid var(--line)}.facts div:last-child{border:0}
+  .tl li{grid-template-columns:1fr;gap:4px}
+  .contact{grid-template-columns:1fr}
+  nav .btn{display:none}
+  section{padding:48px 0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a class="brand" href="#">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="var(--navy)"><polygon points="50,3 56.5,27 43.5,27"/><polygon points="50,97 56.5,73 43.5,73"/><polygon points="90,50 70,44.5 70,55.5"/><polygon points="10,50 30,44.5 30,55.5"/></g>
+      <circle cx="50" cy="50" r="23" fill="var(--ring-fill)" stroke="var(--navy)" stroke-width="7"/>
+      <g fill="none" stroke="var(--sky)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="40.5,42.5 33.5,50 40.5,57.5"/><polyline points="59.5,42.5 66.5,50 59.5,57.5"/><line x1="53.5" y1="40" x2="46.5" y2="60"/></g>
+    </svg>
+    <span>nomad<em>jus</em></span>
+  </a>
+  <div class="navr">
+    <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+    <a class="btn" href="https://t.me/nomadjus"><span lang="ru">Написать</span><span lang="en">Get in touch</span></a>
+  </div>
+</nav>
+
+<header>
+<div class="hero"><div>
+  <div class="kicker"><span lang="ru">Юрист в IT и медиа · Ташкент и удалённо</span><span lang="en">Tech &amp; media lawyer · Tashkent &amp; remote</span></div>
+  <h1><span lang="ru">Право для цифровых продуктов</span><span lang="en">Legal for digital products</span></h1>
+  <p class="lead">
+    <span lang="ru"><b>Всеволод Акимов.</b> 20 лет практики: интеллектуальная собственность, лицензирование, договоры и персональные данные для IT-компаний, digital-бизнеса и медиа. Помогаю бизнесу выпускать продукты и не терять права на них.</span>
+    <span lang="en"><b>Vsevolod Akimov.</b> 20 years in practice: IP, licensing, contracts and personal data for tech companies, digital businesses and media. I help businesses ship products and keep the rights to them.</span>
+  </p>
+  <div class="cta">
+    <a class="btn" href="https://t.me/nomadjus">Telegram @nomadjus</a>
+    <a class="btn ghost" href="#services"><span lang="ru">Чем могу помочь</span><span lang="en">How I can help</span></a>
+  </div>
+</div>
+  <!-- Фото: положить рядом файл photo.jpg и заменить содержимое на <img src="photo.jpg" alt="Всеволод Акимов"> -->
+  <div class="photo"><img src="photo.jpg" width="800" height="1000" alt="Всеволод Акимов"></div>
+</div>
+</header>
+
+<div class="facts">
+  <div><b>20+</b><span lang="ru">лет юридической практики</span><span lang="en">years of legal practice</span></div>
+  <div><b>11+</b><span lang="ru">лет руководства юридическими командами, из них 8 лет во главе практики интеллектуальной собственности</span><span lang="en">years leading legal teams, 8 of them heading an IP practice</span></div>
+  <div><b>RU · EN</b><span lang="ru">английский C1, работа с международными контрагентами</span><span lang="en">English C1, work with multinational counterparties</span></div>
+</div>
+
+<section id="who">
+  <h2><span lang="ru">С кем работаю</span><span lang="en">Who I work with</span></h2>
+  <ul class="who">
+    <li><span lang="ru">IT-стартапы и SaaS</span><span lang="en">Tech startups &amp; SaaS</span></li>
+    <li><span lang="ru">Медиа, реклама и продакшн</span><span lang="en">Media, advertising &amp; production</span></li>
+    <li><span lang="ru">Компании, выходящие на зарубежные рынки</span><span lang="en">Companies going international</span></li>
+    <li><span lang="ru">Резиденты IT Park</span><span lang="en">IT Park residents</span></li>
+    <li><span lang="ru">Разработчики и авторы: права на код, музыку, контент</span><span lang="en">Developers &amp; creators: rights in code, music, content</span></li>
+  </ul>
+</section>
+
+<section id="services">
+  <h2><span lang="ru">Чем могу помочь</span><span lang="en">How I can help</span></h2>
+  <div class="grid">
+    <div class="card"><div class="ic">&lt;ip/&gt;</div>
+      <h3><span lang="ru">Интеллектуальная собственность</span><span lang="en">Intellectual property</span></h3>
+      <p lang="ru">Регистрация товарных знаков, учёт IP-активов, передача исключительных прав на служебные произведения, борьба с контрафактом.</p>
+      <p lang="en">Trademark registration, IP asset recordkeeping, assignment of rights in works made for hire, anti-counterfeiting.</p></div>
+    <div class="card"><div class="ic">&lt;software/&gt;</div>
+      <h3><span lang="ru">Софт и цифровые продукты</span><span lang="en">Software &amp; digital products</span></h3>
+      <p lang="ru">Сопровождение от разработки до релиза: аутсорс, дистрибуция, пользовательские соглашения. Лицензии на компоненты, библиотеки и SDK.</p>
+      <p lang="en">From development to release: outsourcing, distribution, end-user terms. Licensing of components, libraries and SDKs.</p></div>
+    <div class="card"><div class="ic">&lt;deals/&gt;</div>
+      <h3><span lang="ru">Договоры и инвестиции</span><span lang="en">Contracts &amp; investment</span></h3>
+      <p lang="ru">Экспертиза инвестиционных, дистрибуционных и потребительских договоров. Due diligence со стороны инвестора и компании.</p>
+      <p lang="en">Review of investment, distribution and consumer contracts. Due diligence on both the investor and the company side.</p></div>
+    <div class="card"><div class="ic">&lt;data/&gt;</div>
+      <h3><span lang="ru">Персональные данные и проверки</span><span lang="en">Personal data &amp; compliance</span></h3>
+      <p lang="ru">Законная обработка персональных данных, корпоративные политики, сопровождение проверок.</p>
+      <p lang="en">Lawful personal data processing, corporate policies, support during regulatory inspections.</p></div>
+    <div class="card"><div class="ic">&lt;corp/&gt;</div>
+      <h3><span lang="ru">Компания и команда</span><span lang="en">Corporate &amp; employment</span></h3>
+      <p lang="ru">Учредительные документы (ЕС, ЕАЭС), корпоративные договоры, локальные акты, трудовые договоры и споры.</p>
+      <p lang="en">Constitutional documents (EU, EAEU), shareholder agreements, internal policies, employment contracts and disputes.</p></div>
+    <div class="card"><div class="ic">&lt;auto/&gt;</div>
+      <h3><span lang="ru">Legal tech и споры</span><span lang="en">Legal tech &amp; disputes</span></h3>
+      <p lang="ru">Автоматизация договорной работы и учёта IP. Претензии, судебные и административные дела.</p>
+      <p lang="en">Automating contract workflow and IP records. Pre-litigation claims, court and administrative proceedings.</p></div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2><span lang="ru">Форматы и цены</span><span lang="en">Formats &amp; pricing</span></h2>
+  <div class="grid">
+    <div class="card price"><div class="ic">01</div>
+      <h3><span lang="ru">Консультация</span><span lang="en">Consultation</span></h3>
+      <p lang="ru">Час онлайн: разбираем ситуацию и документы, вы уходите с планом действий и рисками.</p>
+      <p lang="en">One hour online: we go through the situation and documents, you leave with an action plan and the risks.</p>
+      <div class="sum"><span lang="ru">от $200</span><span lang="en">from $200</span></div></div>
+    <div class="card price"><div class="ic">02</div>
+      <h3><span lang="ru">Проект</span><span lang="en">Project</span></h3>
+      <p lang="ru">Договор, лицензия, пакет документов для релиза, регистрация товарного знака, due diligence. Цена фиксируется до начала.</p>
+      <p lang="en">A contract, a licence, a release document pack, a trademark filing, due diligence. Fixed price agreed upfront.</p>
+      <div class="sum"><span lang="ru">от $400</span><span lang="en">from $400</span></div></div>
+    <div class="card price feat"><div class="ic">03</div>
+      <h3><span lang="ru">Юрист на аутсорсе</span><span lang="en">Outsourced counsel</span></h3>
+      <p lang="ru">Ежемесячное сопровождение вместо штатного юриста: договоры, IP, персональные данные, текущие вопросы команды.</p>
+      <p lang="en">Monthly retainer instead of an in-house lawyer: contracts, IP, personal data, the team's day-to-day questions.</p>
+      <div class="sum"><span lang="ru">от $800 / мес</span><span lang="en">from $800 / mo</span></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2><span lang="ru">Опыт</span><span lang="en">Experience</span></h2>
+  <ul class="tl">
+    <li><time><span lang="ru">2023 — сейчас</span><span lang="en">2023 — now</span></time><div>
+      <h3><span lang="ru">Юрист IT-компании, Ташкент</span><span lang="en">Lawyer at a tech company, Tashkent</span></h3>
+      <p lang="ru">Единственный юрист: товарные знаки, IP, сделки, персональные данные, сопровождение релизов продуктов.</p>
+      <p lang="en">Sole lawyer: trademarks, IP, transactions, personal data, legal support of product releases.</p></div></li>
+    <li><time>2022 — 2023</time><div>
+      <h3><span lang="ru">Частная практика</span><span lang="en">Private practice</span></h3>
+      <p lang="ru">Претензии и суды, экспертиза сделок, локальные акты.</p>
+      <p lang="en">Claims and litigation, transaction review, internal policies.</p></div></li>
+    <li><time>2014 — 2022</time><div>
+      <h3><span lang="ru">Компания-разработчик ПО · руководитель юридического отдела (IP)</span><span lang="en">Software company · Head of Legal (IP)</span></h3>
+      <p lang="ru">Лицензирование, дистрибуция, интернет-реклама, legal tech, корпоративные документы в ЕС и ЕАЭС, due diligence.</p>
+      <p lang="en">Licensing, distribution, online advertising, legal tech, corporate documents in the EU and EAEU, due diligence.</p></div></li>
+    <li><time>2011 — 2014</time><div>
+      <h3><span lang="ru">Технологическая компания · заместитель руководителя юридического департамента</span><span lang="en">Tech company · Deputy Head of Legal</span></h3>
+      <p lang="ru">B2B-трансляции крупных спортивных событий, защита прав на ПО для вещания, сопровождение PR-кампаний по запуску продуктов.</p>
+      <p lang="en">B2B broadcasting of major sports events, protection of broadcasting software, legal support of product-launch PR campaigns.</p></div></li>
+    <li><time>2006 — 2011</time><div>
+      <h3><span lang="ru">Реклама и телепроизводство</span><span lang="en">Advertising &amp; TV production</span></h3>
+      <p lang="ru">ATL- и BTL-кампании международных брендов, музыкальные премии, продакт-плейсмент, закупка контента у правообладателей США, ЕС, Великобритании и Японии.</p>
+      <p lang="en">ATL and BTL campaigns for international brands, music awards, product placement, content acquisition from rights holders in the US, EU, UK and Japan.</p></div></li>
+  </ul>
+</section>
+
+<section id="faq" class="faq">
+  <h2>FAQ</h2>
+  <details><summary><span lang="ru">Вы работаете удалённо?</span><span lang="en">Do you work remotely?</span></summary>
+    <p lang="ru">Да, большинство задач решаю онлайн. Живу в Ташкенте и могу встретиться лично, готов к командировкам.</p>
+    <p lang="en">Yes, most work happens online. I'm based in Tashkent, happy to meet in person and open to business trips.</p></details>
+  <details><summary><span lang="ru">В каких областях права вы работаете?</span><span lang="en">Which areas of law do you cover?</span></summary>
+    <p lang="ru">Основной опыт: коммерческое право, интеллектуальная собственность, корпоративное и трудовое право, персональные данные. Работаю с документами как континентальной, так и англосаксонской (common law) системы. Где нужен местный адвокат, помогу найти и буду координировать.</p>
+    <p lang="en">Core experience: commercial law, intellectual property, corporate and employment law, personal data. I work with both continental (civil law) and common law documents. Where local counsel is needed, I'll help find them and coordinate.</p></details>
+  <details><summary><span lang="ru">Как с конфиденциальностью?</span><span lang="en">What about confidentiality?</span></summary>
+    <p lang="ru">Всё, что вы рассказываете, остаётся между нами. Подпишу NDA до того, как вы пришлёте документы. Клиентов на сайте не называю.</p>
+    <p lang="en">Everything you share stays between us. I'll sign an NDA before you send any documents. I don't name clients publicly.</p></details>
+  <details><summary><span lang="ru">Как быстро вы отвечаете?</span><span lang="en">How fast do you reply?</span></summary>
+    <p lang="ru">Обычно в течение рабочего дня. Срочные вопросы обсуждаем отдельно.</p>
+    <p lang="en">Usually within one business day. Urgent matters by arrangement.</p></details>
+  <details><summary><span lang="ru">Работаете на английском?</span><span lang="en">Do you work in English?</span></summary>
+    <p lang="ru">Да, английский C1: переписка, переговоры и договоры с международными контрагентами.</p>
+    <p lang="en">Yes, English at C1: correspondence, negotiations and contracts with multinational counterparties.</p></details>
+</section>
+
+<section id="contact">
+  <h2><span lang="ru">Контакты</span><span lang="en">Contact</span></h2>
+  <div class="contact">
+    <dl>
+      <dt>Telegram</dt><dd><a href="https://t.me/nomadjus">@nomadjus</a></dd>
+    </dl>
+    <div>
+      <p style="margin-top:0;color:var(--muted)"><span lang="ru">Работаю с проектами, на частичной занятости и как внешний юрист компании. Удалённо или в Ташкенте.</span><span lang="en">Project work, part-time or as your outsourced in-house counsel. Remote or in Tashkent.</span></p>
+      <div class="soc"><a class="btn" href="https://t.me/nomadjus"><span lang="ru">Написать в Telegram</span><span lang="en">Message on Telegram</span></a>
+      <a class="li" href="https://www.linkedin.com/in/vsevolodakimov/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75v5.7h-4v-5.05c0-1.2-.02-2.75-1.7-2.75-1.7 0-1.95 1.3-1.95 2.66v5.14h-3.95z"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 nomadjus · <span lang="ru">Всеволод Акимов</span><span lang="en">Vsevolod Akimov</span></span>
+  <span lang="ru">Информация на сайте не является публичной офертой.</span><span lang="en">Nothing on this site is a public offer.</span>
+</footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('lang');
+  function set(l){root.setAttribute('data-l',l);root.lang=l;btn.textContent=l==='ru'?'EN':'RU';
+    document.title=l==='ru'?'nomadjus — Всеволод Акимов, юрист в IT':'nomadjus — Vsevolod Akimov, tech lawyer';
+    try{localStorage.setItem('l',l)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('l')}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang');
+  set(q==='en'||q==='ru'?q:(saved||((navigator.language||'ru').slice(0,2)==='ru'?'ru':'en')));
+  btn.addEventListener('click',function(){set(root.getAttribute('data-l')==='ru'?'en':'ru')});
+})();
+</script>
+</body>
+</html>
